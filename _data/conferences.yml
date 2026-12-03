@@ -596,3 +596,59 @@
   end: 2027-06-08
   sub: SEC
   note:
+
+- title: ICSE
+  year: 2027
+  id: icse2027
+  full_name: International Conference on Software Engineering
+  link: https://conf.researchr.org/home/icse-2027
+  deadline: '2026-06-30 23:59:59'
+  timezone: UTC-12
+  place: Dublin, Ireland
+  date: 25 April - 1 May, 2027
+  start: 2027-04-25
+  end: 2027-05-01
+  sub: SE
+  note:
+
+- title: FSE
+  year: 2027
+  id: fse2027
+  full_name: ACM International Conference on the Foundations of Software Engineering
+  link: https://conf.researchr.org/home/fse-2027
+  deadline: '2026-10-02 23:59:59'
+  timezone: UTC-12
+  place: Shenzhen, China
+  date: 12-16, July, 2027
+  start: 2027-07-12
+  end: 2027-07-16
+  sub: SE
+  note:
+
+- title: ISSTA
+  year: 2027
+  id: issta2027-abstract
+  full_name: International Symposium on Software Testing and Analysis
+  link: https://conf.researchr.org/home/issta-2027
+  deadline: '2027-01-08 23:59:59'
+  timezone: UTC-12
+  place: Singapore
+  date: 7-10, September, 2027
+  start: 2027-09-07
+  end: 2027-09-10
+  sub: SE
+  note: abstract submission
+
+- title: ISSTA
+  year: 2027
+  id: issta2027
+  full_name: International Symposium on Software Testing and Analysis
+  link: https://conf.researchr.org/home/issta-2027
+  deadline: '2027-01-11 23:59:59'
+  timezone: UTC-12
+  place: Singapore
+  date: 7-10, September, 2027
+  start: 2027-09-07
+  end: 2027-09-10
+  sub: SE
+  note: full paper submission

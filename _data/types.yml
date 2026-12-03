@@ -11,6 +11,9 @@
 - name: Security
   sub: SEC
   color: "oklch(0.60 0.19 30)"
+- name: Software Engineering
+  sub: SE
+  color: "oklch(0.62 0.15 75)"
 # - name: Machine Learning
 #   sub: ML
 # - name: Computer Vision
