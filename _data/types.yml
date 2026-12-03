@@ -14,6 +14,9 @@
 - name: Software Engineering
   sub: SE
   color: "oklch(0.62 0.15 75)"
+- name: Distributed Systems
+  sub: DS
+  color: "oklch(0.60 0.18 350)"
 # - name: Machine Learning
 #   sub: ML
 # - name: Computer Vision

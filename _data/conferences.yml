@@ -652,3 +652,157 @@
   end: 2027-09-10
   sub: SE
   note: full paper submission
+
+- title: EuroSys
+  year: 2027
+  id: eurosys2027-r1
+  full_name: European Conference on Computer Systems
+  link: https://2027.eurosys.org/
+  deadline: '2026-05-14 23:59:59'
+  timezone: UTC-12
+  place: Rabat, Morocco
+  date: 19-23, April, 2027
+  start: 2027-04-19
+  end: 2027-04-23
+  sub: DS
+  note: Spring round
+
+- title: EuroSys
+  year: 2027
+  id: eurosys2027-r2
+  full_name: European Conference on Computer Systems
+  link: https://2027.eurosys.org/
+  deadline: '2026-09-24 23:59:59'
+  timezone: UTC-12
+  place: Rabat, Morocco
+  date: 19-23, April, 2027
+  start: 2027-04-19
+  end: 2027-04-23
+  sub: DS
+  note: Fall round
+
+- title: OPODIS
+  year: 2026
+  id: opodis2026
+  full_name: International Conference on Principles of Distributed Systems
+  link: https://opodis26.software.imdea.org/
+  deadline: '2026-09-10 23:59:59'
+  timezone: UTC-12
+  place: Madrid, Spain
+  date: 9-11, December, 2026
+  start: 2026-12-09
+  end: 2026-12-11
+  sub: DS
+  note: 
+
+- title: Middleware
+  year: 2027
+  id: middleware2027-r1
+  full_name: ACM/IFIP International Middleware Conference
+  link: https://middleware-conf.github.io/2027/
+  deadline: '2026-12-04 23:59:59'
+  timezone: UTC-12
+  place: Kyoto, Japan
+  date: 13-17, December, 2027
+  start: 2027-12-13
+  end: 2027-12-17
+  sub: DS
+  note: Winter round
+
+- title: DisCoTec
+  year: 2027
+  id: discotec2027-abstract
+  full_name: International Federated Conference on Distributed Computing Techniques (COORDINATION, DAIS, FORTE)
+  link: https://www.discotec.org/2027/
+  deadline: '2027-01-28 23:59:59'
+  timezone: UTC-12
+  place: Augsburg, Germany
+  date: 14-18, June, 2027
+  start: 2027-06-14
+  end: 2027-06-18
+  sub: DS
+  note: abstract submission
+
+- title: DisCoTec
+  year: 2027
+  id: discotec2027
+  full_name: International Federated Conference on Distributed Computing Techniques (COORDINATION, DAIS, FORTE)
+  link: https://www.discotec.org/2027/
+  deadline: '2027-02-04 23:59:59'
+  timezone: UTC-12
+  place: Augsburg, Germany
+  date: 14-18, June, 2027
+  start: 2027-06-14
+  end: 2027-06-18
+  sub: DS
+  note: full paper submission
+
+- title: PODC
+  year: 2027
+  id: podc2027-abstract
+  full_name: ACM Symposium on Principles of Distributed Computing
+  link: https://www.podc.org/podc2027/
+  deadline: '2027-02-02 23:59:59'
+  timezone: UTC-12
+  place: Reykjavik, Iceland
+  date: 21-25, June, 2027
+  start: 2027-06-21
+  end: 2027-06-25
+  sub: DS
+  note: abstract submission
+
+- title: PODC
+  year: 2027
+  id: podc2027
+  full_name: ACM Symposium on Principles of Distributed Computing
+  link: https://www.podc.org/podc2027/
+  deadline: '2027-02-08 23:59:59'
+  timezone: UTC-12
+  place: Reykjavik, Iceland
+  date: 21-25, June, 2027
+  start: 2027-06-21
+  end: 2027-06-25
+  sub: DS
+  note: full paper submission
+
+- title: Middleware
+  year: 2027
+  id: middleware2027-r2-abstract
+  full_name: ACM/IFIP International Middleware Conference
+  link: https://middleware-conf.github.io/2027/
+  deadline: '2027-05-28 23:59:59'
+  timezone: UTC-12
+  place: Kyoto, Japan
+  date: 13-17, December, 2027
+  start: 2027-12-13
+  end: 2027-12-17
+  sub: DS
+  note: Summer round, abstract registration
+
+- title: Middleware
+  year: 2027
+  id: middleware2027-r2
+  full_name: ACM/IFIP International Middleware Conference
+  link: https://middleware-conf.github.io/2027/
+  deadline: '2027-06-04 23:59:59'
+  timezone: UTC-12
+  place: Kyoto, Japan
+  date: 13-17, December, 2027
+  start: 2027-12-13
+  end: 2027-12-17
+  sub: DS
+  note: Summer round, full paper submission
+
+- title: Euro-Par
+  year: 2027
+  id: europar2027
+  full_name: International European Conference on Parallel and Distributed Computing
+  link: https://2027.euro-par.org/
+  deadline: 'TBA'
+  timezone: UTC-12
+  place: Groningen, Netherlands
+  date: 23-27, August, 2027
+  start: 2027-08-23
+  end: 2027-08-27
+  sub: DS
+  note: 
