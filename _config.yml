@@ -2,11 +2,12 @@ title: PL Conference Deadlines
 description: Countdowns to PL conference deadlines
 author: Yichen Xu
 
-domain: "www.pl-deadlines.info"
-baseurl: ""
+domain: "mhamido.github.io"
+baseurl: "/pl-deadlines"
+url: "https://mhamido.github.io"
 
 twitter_hashtag: machinelearning
-github_username: linyxus
+github_username: mhamido
 github_repo: pl-deadlines
 
 markdown: kramdown
@@ -14,7 +15,7 @@ ga_id:
 
 include: ['_pages']
 
-repository: linyxus/pl-deadlines
+repository: mhamido/pl-deadlines
 
 exclude:
   - redesign
